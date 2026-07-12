@@ -132,6 +132,10 @@ SARIMA achieved the best overall forecasting performance and was selected as the
 
 ---
 
+## 🔗 Live Demo
+https://salesforec.streamlit.app/
+---
+
 ## Author
 
 Sneha
