@@ -7,6 +7,16 @@
 This project develops an end-to-end sales forecasting and demand intelligence solution using machine learning and statistical forecasting techniques.
 
 The system predicts future sales, detects anomalies, segments products based on demand behavior, and visualizes insights through an interactive Streamlit dashboard.
+---
+## Google Colab Notebook
+
+📓 **Open in Google Colab:**
+https://colab.research.google.com/drive/1tlm-_QZNXSAqn1WYLo76sWWukq3Im7GY?usp=sharing
+
+---
+## 🔗 Live Demo
+https://salesforec.streamlit.app/
+---
 
 ---
 
@@ -130,10 +140,6 @@ SARIMA achieved the best overall forecasting performance and was selected as the
 - API Deployment
 - Cloud Deployment
 
----
-
-## 🔗 Live Demo
-https://salesforec.streamlit.app/
 ---
 
 ## Author
